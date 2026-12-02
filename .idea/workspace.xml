@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3J5xIugxLs4NDqrzl06C67I7SYb" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.my_first.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Answer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Answer2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.File Handling.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Lseson 8.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Sir Tare  Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Python.activity practice.executor&quot;: &quot;Run&quot;,
+    &quot;Python.activity.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ans.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ans1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ans2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.answer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.card_generator.executor&quot;: &quot;Run&quot;,
+    &quot;Python.card_generator_shs.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cinde_answer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.class_record.executor&quot;: &quot;Run&quot;,
+    &quot;Python.exam 2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.exam.executor&quot;: &quot;Run&quot;,
+    &quot;Python.file handling.executor&quot;: &quot;Run&quot;,
+    &quot;Python.final practice.executor&quot;: &quot;Run&quot;,
+    &quot;Python.for and while loop activity.executor&quot;: &quot;Run&quot;,
+    &quot;Python.for loop and while loop.executor&quot;: &quot;Run&quot;,
+    &quot;Python.gh.executor&quot;: &quot;Run&quot;,
+    &quot;Python.hands_on.executor&quot;: &quot;Run&quot;,
+    &quot;Python.james_calunod.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 10.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 11.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 12 + compound interest calcu.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 12.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 13.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 14.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 15.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 16 exercise.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 16.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 17.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 5 + import math.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 6 + calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 7.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lesson 9.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lessson 6 + calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lessson 6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maghanoy_practice.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mastered_exam.executor&quot;: &quot;Run&quot;,
+    &quot;Python.practice python codes.executor&quot;: &quot;Run&quot;,
+    &quot;Python.practice.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_module.executor&quot;: &quot;Run&quot;,
+    &quot;Python.re-exam.executor&quot;: &quot;Run&quot;,
+    &quot;Python.review.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ssms.executor&quot;: &quot;Run&quot;,
+    &quot;Python.trend.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/JR Dullin Maghanoy/OneDrive/Desktop/School Purposes/PythonProject&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N5" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N4" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N3" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N2" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Folder1\Activity" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\School_Purposes" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\study\PythonProject\Folder\Activity" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.gh">
+    <configuration name="gh" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/gh.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="lesson 1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\study\PythonProject\Bro Code Lessons\lesson 1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Folder123" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\study\PythonProject\Folder123\Activity123\Actvitity1\main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.gh" />
+        <item itemvalue="Python.main" />
+        <item itemvalue="Python.lesson 1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="" />
+      <created>1788964654006</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1788964654006</updated>
+      <workItem from="1788964655015" duration="301000" />
+      <workItem from="1788965053609" duration="15000" />
+      <workItem from="1788965084390" duration="17000" />
+      <workItem from="1789032189090" duration="1112000" />
+      <workItem from="1789133587272" duration="194000" />
+      <workItem from="1789136518045" duration="4299000" />
+      <workItem from="1789178379826" duration="5889000" />
+      <workItem from="1789185105615" duration="1000" />
+      <workItem from="1789210320916" duration="3457000" />
+      <workItem from="1789222544977" duration="1802000" />
+      <workItem from="1789386983770" duration="73000" />
+      <workItem from="1789387068460" duration="90000" />
+      <workItem from="1789387172752" duration="416000" />
+      <workItem from="1789387660960" duration="280000" />
+      <workItem from="1789439497935" duration="4691000" />
+      <workItem from="1789449124288" duration="4471000" />
+      <workItem from="1789478546629" duration="499000" />
+      <workItem from="1789563355411" duration="10031000" />
+      <workItem from="1789624887860" duration="11834000" />
+      <workItem from="1789792629883" duration="192000" />
+      <workItem from="1789807682515" duration="4436000" />
+      <workItem from="1789978415356" duration="171000" />
+      <workItem from="1789982788418" duration="1680000" />
+      <workItem from="1789986837749" duration="703000" />
+      <workItem from="1789995698190" duration="5211000" />
+      <workItem from="1790031537092" duration="10639000" />
+      <workItem from="1790051808547" duration="1830000" />
+      <workItem from="1790053653839" duration="2080000" />
+      <workItem from="1790060971792" duration="344000" />
+      <workItem from="1790061337426" duration="7680000" />
+      <workItem from="1790153089807" duration="3780000" />
+      <workItem from="1790163039131" duration="9203000" />
+      <workItem from="1790402560202" duration="11454000" />
+      <workItem from="1790428286913" duration="10507000" />
+      <workItem from="1790466867920" duration="11312000" />
+      <workItem from="1790479776589" duration="4081000" />
+      <workItem from="1790595815937" duration="2311000" />
+      <workItem from="1790602315478" duration="111000" />
+      <workItem from="1790602445638" duration="3117000" />
+      <workItem from="1790605586727" duration="4705000" />
+      <workItem from="1790610521561" duration="1162000" />
+      <workItem from="1790642939695" duration="94000" />
+      <workItem from="1790643069414" duration="3000" />
+      <workItem from="1790643085362" duration="8258000" />
+      <workItem from="1790661259736" duration="7806000" />
+      <workItem from="1790678537558" duration="2588000" />
+      <workItem from="1790684886462" duration="6763000" />
+      <workItem from="1790693979622" duration="916000" />
+      <workItem from="1790723959536" duration="1728000" />
+      <workItem from="1790725845952" duration="96000" />
+      <workItem from="1790765574288" duration="601000" />
+      <workItem from="1790851231627" duration="1984000" />
+      <workItem from="1790853228153" duration="1994000" />
+      <workItem from="1790855242471" duration="467000" />
+      <workItem from="1790992428799" duration="1753000" />
+      <workItem from="1790994988907" duration="221000" />
+      <workItem from="1791023978609" duration="3068000" />
+      <workItem from="1791084499061" duration="31000" />
+      <workItem from="1791085030112" duration="72000" />
+      <workItem from="1791085532875" duration="379000" />
+      <workItem from="1791085932435" duration="243000" />
+      <workItem from="1791086196813" duration="2109000" />
+      <workItem from="1791090564440" duration="3137000" />
+      <workItem from="1791176122710" duration="3768000" />
+      <workItem from="1791196031458" duration="831000" />
+      <workItem from="1791244095139" duration="96000" />
+      <workItem from="1791244212149" duration="182000" />
+      <workItem from="1791244406960" duration="107000" />
+      <workItem from="1791248467858" duration="647000" />
+      <workItem from="1791263642855" duration="1750000" />
+      <workItem from="1791265650114" duration="407000" />
+      <workItem from="1791451343870" duration="369000" />
+      <workItem from="1791451834136" duration="2000" />
+      <workItem from="1791452035520" duration="346000" />
+      <workItem from="1791681400811" duration="1000" />
+      <workItem from="1791691546584" duration="787000" />
+      <workItem from="1791727166240" duration="23000" />
+      <workItem from="1791727199529" duration="5000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/Folder/Activity/ActivityFive/Answer.py</url>
+          <line>4</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$activity.coverage" NAME="activity Coverage Results" MODIFIED="1791248985704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_12___compound_interest_calcu.coverage" NAME="lesson 12 + compound interest calcu Coverage Results" MODIFIED="1791179467976" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_9.coverage" NAME="lesson 9 Coverage Results" MODIFIED="1791177740207" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lessson_6.coverage" NAME="lessson 6 Coverage Results" MODIFIED="1790610303248" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_16.coverage" NAME="lesson 16 Coverage Results" MODIFIED="1790688311577" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_12.coverage" NAME="lesson 12 Coverage Results" MODIFIED="1790665147777" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$for_and_while_loop_activity.coverage" NAME="for and while loop activity Coverage Results" MODIFIED="1790643263302" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_15.coverage" NAME="lesson 15 Coverage Results" MODIFIED="1791179820027" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$activity_practice.coverage" NAME="activity practice Coverage Results" MODIFIED="1790439290193" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$james_calunod.coverage" NAME="james_calunod Coverage Results" MODIFIED="1791196368395" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_3.coverage" NAME="lesson 3 Coverage Results" MODIFIED="1790605969580" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_13.coverage" NAME="lesson 13 Coverage Results" MODIFIED="1790667752679" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_10.coverage" NAME="lesson 10 Coverage Results" MODIFIED="1791178877823" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$Lseson_8.coverage" NAME="Lseson 8 Coverage Results" MODIFIED="1790648189966" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_5___import_math.coverage" NAME="lesson 5 + import math Coverage Results" MODIFIED="1791176860093" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_5.coverage" NAME="lesson 5 Coverage Results" MODIFIED="1790607665045" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_2.coverage" NAME="lesson 2 Coverage Results" MODIFIED="1791092312281" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_16_exercise.coverage" NAME="lesson 16 exercise Coverage Results" MODIFIED="1790693263626" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_14.coverage" NAME="lesson 14 Coverage Results" MODIFIED="1791179769910" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lessson_6___calculator.coverage" NAME="lessson 6 + calculator Coverage Results" MODIFIED="1790644015461" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_17.coverage" NAME="lesson 17 Coverage Results" MODIFIED="1790765984197" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_11.coverage" NAME="lesson 11 Coverage Results" MODIFIED="1791179138715" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$practice_python_codes.coverage" NAME="practice python codes Coverage Results" MODIFIED="1791028062413" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$trend.coverage" NAME="trend Coverage Results" MODIFIED="1789182143667" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_6___calculator.coverage" NAME="lesson 6 + calculator Coverage Results" MODIFIED="1791177733588" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$hands_on.coverage" NAME="hands_on Coverage Results" MODIFIED="1791265807967" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$final_practice.coverage" NAME="final practice Coverage Results" MODIFIED="1790054484232" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_7.coverage" NAME="lesson 7 Coverage Results" MODIFIED="1790647315762" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$for_loop_and_while_loop.coverage" NAME="for loop and while loop Coverage Results" MODIFIED="1790403006416" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_1.coverage" NAME="lesson 1 Coverage Results" MODIFIED="1790603047143" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$Sir_Tare__Activity.coverage" NAME="Sir Tare  Activity Coverage Results" MODIFIED="1790476269746" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/practice_python_codes_py$lesson_4.coverage" NAME="lesson 4 Coverage Results" MODIFIED="1790607081606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>

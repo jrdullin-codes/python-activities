@@ -1,0 +1,7 @@
+1. Greater Than 6 Letters: ['Programming', 'Computer', 'Database', 'Dictionary', 'Variable', 'Function', 'Algorithm']
+2. Words Starts With P: ['Python', 'Programming']
+3. Words contain the letter a: 5
+4. Longest Word: ['Programming']
+5. Uppercase Words: ['PYTHON', 'PROGRAMMING', 'COMPUTER', 'DATABASE', 'DICTIONARY', 'VARIABLE', 'FUNCTION', 'ALGORITHM']
+ Lowercase Words: ['code', 'loop']
+6. Words contain at least two vowels: 9

@@ -1,0 +1,17 @@
+Activity 5 – Duplicate Number Detector (List)
+Create the following list:
+numbers = [5, 8, 3, 5, 9, 8, 2, 7, 3, 10, 5, 2]
+Using loops and conditional statements:
+1. Display all unique numbers (numbers that appear only once).
+2. Display all duplicate numbers without displaying the same duplicate more than once.
+3. Count how many times each number appears.
+4. Identify the number with the highest frequency.
+5. Display the numbers that appear exactly twice.
+Additional challenge: Solve
+
+# /EXPECTED OUTPUT
+# 1. Unique [7, 9, 10]
+# 2. Duplicated numbers [2, 3, 5, 8]
+# 3. Number counts [[2, 2] [3, 2] [5, 3] [7, 1] [8, 2] [9, 1] [10, 1]
+# 4. Highest frequency number is 5
+# 5. Display the numbers that appear exactly twice. [2, 3, 8]
