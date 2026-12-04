@@ -1,2 +1,0 @@
-name = "student"
-print(name)
