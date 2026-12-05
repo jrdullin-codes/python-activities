@@ -1,0 +1,8 @@
+1. ['Programming', 'Computer', 'Database', 'Dictionary', 'Variable', 'Function', 'Algorithm']
+2. ['Python', 'Programming']
+3. 0
+   10
+4. ['Programming']
+3. ['PYTHON', 'PROGRAMMING', 'COMPUTER', 'DATABASE', 'DICTIONARY', 'VARIABLE', 'FUNCTION', 'ALGORITHM']
+   ['code', 'loop']
+6. 9

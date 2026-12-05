@@ -1,0 +1,6 @@
+1. [['Laptop', 5], ['Mouse', 15], ['Keyboard', 8], ['Monitor', 3], ['Headset', 12], ['Printer', 2]]
+2. [['Monitor', 3], ['Printer', 2]]
+3. [['Mouse', 15], ['Headset', 12]]
+4. 0
+5. [5, 15, 8, 3, 12, 2]
+6. [15]

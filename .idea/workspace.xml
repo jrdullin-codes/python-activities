@@ -4,36 +4,44 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol1/Act/Act5/N1/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol1/Act/Act5/N2/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol1/Act/Act5/N3/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol1/Act/Act5/N4/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol1/Act/Act5/N5/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol123/Act/Act5/N1/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol123/Act/Act5/N2/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol123/Act/Act5/N3/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol12345/act/act5/N1/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol12345/act/act5/N2/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol12345/act/act5/N3/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol12345/act/act5/N4/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol12345/act/act5/N5/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol2/Act/Act5/N1/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol2/Act/Act5/N2/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol2/Act/Act5/N3/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol2/Act/Act5/N4/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol2/Act/Act5/N5/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol345/Act/Act5/N3/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol345/Act/Act5/N4/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Fol345/Act/Act5/N5/ans.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ans123.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ans12345.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ans2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ans345.py" afterDir="false" />
+    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="practice activity5 for final exam">
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans3.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans4.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/ans5.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N2/ans1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N3/ans1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N5/ans1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N6/ans1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N2/ans1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N3/ans1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N4/ans1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N5/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PythonProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/instructions.txt" beforeDir="false" afterPath="$PROJECT_DIR$/instructions.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Calunod/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/Calunod/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Fol1/Act/Act5/N1/ans.py" beforeDir="false" afterPath="$PROJECT_DIR$/Fol1/Act/Act5/N1/ans.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/My_game/1st_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/My_game/1st_game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/My_game/2ns_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/My_game/2ns_game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N1/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N2/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N2/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N3/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N3/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N4/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N4/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N5/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N5/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N6/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N6/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N1/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N2/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N2/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N3/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N3/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N4/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N4/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N5/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N5/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N6/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N6/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f4/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N1/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f4/act/act1/N2/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N4/ans1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonProject4/f5/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N1/ans1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,101 +69,104 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;JavaScript Debug.my_first.html.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.Answer.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Answer2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.File Handling.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Lseson 8.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Sir Tare  Activity.executor&quot;: &quot;Run&quot;,
-    &quot;Python.activity practice.executor&quot;: &quot;Run&quot;,
-    &quot;Python.activity.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ans.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ans0.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ans1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ans123.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ans12345.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ans2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ans345.executor&quot;: &quot;Run&quot;,
-    &quot;Python.answer.executor&quot;: &quot;Run&quot;,
-    &quot;Python.card_generator.executor&quot;: &quot;Run&quot;,
-    &quot;Python.card_generator_shs.executor&quot;: &quot;Run&quot;,
-    &quot;Python.cinde_answer.executor&quot;: &quot;Run&quot;,
-    &quot;Python.class_record.executor&quot;: &quot;Run&quot;,
-    &quot;Python.exam 2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.exam.executor&quot;: &quot;Run&quot;,
-    &quot;Python.file handling.executor&quot;: &quot;Run&quot;,
-    &quot;Python.final practice.executor&quot;: &quot;Run&quot;,
-    &quot;Python.for and while loop activity.executor&quot;: &quot;Run&quot;,
-    &quot;Python.for loop and while loop.executor&quot;: &quot;Run&quot;,
-    &quot;Python.gh.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hands_on.executor&quot;: &quot;Run&quot;,
-    &quot;Python.james_calunod.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 10.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 11.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 12 + compound interest calcu.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 12.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 13.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 14.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 15.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 16 exercise.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 16.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 17.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 4.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 5 + import math.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 6 + calculator.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 7.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lesson 9.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lessson 6 + calculator.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lessson 6.executor&quot;: &quot;Run&quot;,
-    &quot;Python.maghanoy_practice.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.mastered_exam.executor&quot;: &quot;Run&quot;,
-    &quot;Python.practice python codes.executor&quot;: &quot;Run&quot;,
-    &quot;Python.practice.executor&quot;: &quot;Run&quot;,
-    &quot;Python.python_module.executor&quot;: &quot;Run&quot;,
-    &quot;Python.re-exam.executor&quot;: &quot;Run&quot;,
-    &quot;Python.review.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ssms.executor&quot;: &quot;Run&quot;,
-    &quot;Python.trend.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/JR Dullin Maghanoy/OneDrive/Desktop/School Purposes/PythonProject/Fol2/Act/Act5/N5&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.my_first.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Answer.executor": "Run",
+    "Python.Answer2.executor": "Run",
+    "Python.File Handling.executor": "Run",
+    "Python.Lseson 8.executor": "Run",
+    "Python.Sir Tare  Activity.executor": "Run",
+    "Python.activity practice.executor": "Run",
+    "Python.activity.executor": "Run",
+    "Python.ans.executor": "Run",
+    "Python.ans0.executor": "Run",
+    "Python.ans1.executor": "Run",
+    "Python.ans123.executor": "Run",
+    "Python.ans12345.executor": "Run",
+    "Python.ans2.executor": "Run",
+    "Python.ans3.executor": "Run",
+    "Python.ans345.executor": "Run",
+    "Python.ans4.executor": "Run",
+    "Python.ans5.executor": "Run",
+    "Python.answer.executor": "Run",
+    "Python.card_generator.executor": "Run",
+    "Python.card_generator_shs.executor": "Run",
+    "Python.cinde_answer.executor": "Run",
+    "Python.class_record.executor": "Run",
+    "Python.exam 2.executor": "Run",
+    "Python.exam.executor": "Run",
+    "Python.file handling.executor": "Run",
+    "Python.final practice.executor": "Run",
+    "Python.for and while loop activity.executor": "Run",
+    "Python.for loop and while loop.executor": "Run",
+    "Python.gh.executor": "Run",
+    "Python.hands_on.executor": "Run",
+    "Python.james_calunod.executor": "Run",
+    "Python.lesson 1.executor": "Run",
+    "Python.lesson 10.executor": "Run",
+    "Python.lesson 11.executor": "Run",
+    "Python.lesson 12 + compound interest calcu.executor": "Run",
+    "Python.lesson 12.executor": "Run",
+    "Python.lesson 13.executor": "Run",
+    "Python.lesson 14.executor": "Run",
+    "Python.lesson 15.executor": "Run",
+    "Python.lesson 16 exercise.executor": "Run",
+    "Python.lesson 16.executor": "Run",
+    "Python.lesson 17.executor": "Run",
+    "Python.lesson 2.executor": "Run",
+    "Python.lesson 3.executor": "Run",
+    "Python.lesson 4.executor": "Run",
+    "Python.lesson 5 + import math.executor": "Run",
+    "Python.lesson 5.executor": "Run",
+    "Python.lesson 6 + calculator.executor": "Run",
+    "Python.lesson 7.executor": "Run",
+    "Python.lesson 9.executor": "Run",
+    "Python.lessson 6 + calculator.executor": "Run",
+    "Python.lessson 6.executor": "Run",
+    "Python.maghanoy_practice.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.mastered_exam.executor": "Run",
+    "Python.practice python codes.executor": "Run",
+    "Python.practice.executor": "Run",
+    "Python.python_module.executor": "Run",
+    "Python.re-exam.executor": "Run",
+    "Python.review.executor": "Run",
+    "Python.ssms.executor": "Run",
+    "Python.trend.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/JR Dullin Maghanoy/OneDrive/Desktop/School Purposes/PythonProject/PythonProject4/f5/act/act1/N5",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N5" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N4" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N3" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5\N2" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol12345\act\act5\N5" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N5" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N4" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N3" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N2" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f4\act\N6" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f4\act\act1" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Folder1\Activity" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\School_Purposes" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\study\PythonProject\Folder\Activity" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.gh">
+  <component name="RunManager">
     <configuration name="gh" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
@@ -329,10 +340,23 @@
       <workItem from="1791727166240" duration="23000" />
       <workItem from="1791727199529" duration="5000" />
     </task>
+    <task id="LOCAL-00001" summary="practice activity5 for final exam">
+      <option name="closed" value="true" />
+      <created>1796291072065</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796291072065</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="practice activity5 for final exam" />
+    <option name="LAST_COMMIT_MESSAGE" value="practice activity5 for final exam" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/practice_python_codes_py$activity.coverage" NAME="activity Coverage Results" MODIFIED="1791248985704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

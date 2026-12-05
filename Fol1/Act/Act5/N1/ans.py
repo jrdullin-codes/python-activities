@@ -16,4 +16,4 @@ for i in numbers:
         unique.append(i)
 
 unique.sort()
-print(unique)
+# print(unique)

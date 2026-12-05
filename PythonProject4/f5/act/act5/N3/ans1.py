@@ -7,3 +7,16 @@ numbers = [5, 8, 3, 5, 9, 8, 2, 7, 3, 10, 5, 2]
 # 5. Display the numbers that appear exactly twice.
 # Additional challenge: Solve this activity using nested loops. Do not use set() or
 # count().
+show = []
+for i in sorted(numbers):
+    if i not in show:
+        show.append(i)
+num_count = []
+for j in show:
+    count = 0
+    for i in numbers:
+        if i==j:
+            count+= 1
+    num_count.append([j, count])
+
+# print(num_count)
